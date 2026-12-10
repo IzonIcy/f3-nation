@@ -471,6 +471,8 @@ export async function updateFutureInstances(
       | "eventTypeIds"
       | "eventTagIds"
     )[];
+    /** When set, dates owned by another org are left unchanged. */
+    onlyOrgId?: number;
   },
 ): Promise<number> {
   return db.transaction((tx) =>
@@ -502,6 +504,9 @@ async function updateFutureInstancesInTransaction(
       and(
         eq(schema.eventInstances.seriesId, series.id),
         gte(schema.eventInstances.startDate, fromDate),
+        options?.onlyOrgId != null
+          ? eq(schema.eventInstances.orgId, options.onlyOrgId)
+          : undefined,
       ),
     );
 
@@ -726,6 +731,7 @@ const sameIds = (a: number[], b: number[]) =>
 export async function syncFutureInstancesAfterSeriesEdit(
   db: AppDb,
   before: SeriesSnapshot,
+  options?: { onlyOrgId?: number },
 ): Promise<void> {
   const after = await loadSeriesSnapshot(db, before.id);
   if (!after?.isActive || !after.dayOfWeek) return;
@@ -767,5 +773,6 @@ export async function syncFutureInstancesAfterSeriesEdit(
   await updateFutureInstances(db, after, undefined, {
     fields,
     previous: before,
+    onlyOrgId: options?.onlyOrgId,
   });
 }
