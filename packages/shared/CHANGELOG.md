@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.0](https://github.com/F3-Nation/f3-nation/compare/pkg-shared@0.9.0...pkg-shared@0.10.0) (2026-12-10)
+
+
+### Features
+
+* **api,shared:** list rows due for annual review at /v1/last-reviewed ([#2062](https://github.com/F3-Nation/f3-nation/issues/2062)) ([b2b3984](https://github.com/F3-Nation/f3-nation/commit/b2b39840e18fb0627d631a39b4a0557721ff0a9a))
+
 ## [0.9.0](https://github.com/F3-Nation/f3-nation/compare/pkg-shared@0.8.0...pkg-shared@0.9.0) (2026-11-29)
 
 

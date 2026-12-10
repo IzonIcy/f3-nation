@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.14.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.13.0...pkg-db@0.14.0) (2026-12-10)
+
+
+### Features
+
+* **api,slackbot,db:** manage achievement definitions through the API ([#2038](https://github.com/F3-Nation/f3-nation/issues/2038)) ([35a1952](https://github.com/F3-Nation/f3-nation/commit/35a1952b7f4b844030a1be27583b973e6fa4c73d))
+* **db:** add last_annual_review to locations and events ([#2026](https://github.com/F3-Nation/f3-nation/issues/2026)) ([fbe8ed7](https://github.com/F3-Nation/f3-nation/commit/fbe8ed76fdeded441f8cc15c2c5ecfc19cf542b4))
+
+
+### Bug Fixes
+
+* **api,db:** reset the characterization suite's own test database ([#1977](https://github.com/F3-Nation/f3-nation/issues/1977)) ([b83801b](https://github.com/F3-Nation/f3-nation/commit/b83801b5ed25ecfa50b5ead3ef23763f38125919))
+* **db,api,slackbot,db-python:** allow one planned Q per event instance ([#1991](https://github.com/F3-Nation/f3-nation/issues/1991)) ([ee1ceb7](https://github.com/F3-Nation/f3-nation/commit/ee1ceb734015ca708ac75d2e7dffd56442042eb1))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/logger bumped to 0.4.0
+    * @acme/shared bumped to 0.10.0
+
 ## [0.13.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.12.0...pkg-db@0.13.0) (2026-11-29)
 
 
